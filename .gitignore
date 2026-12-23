@@ -1,0 +1,54 @@
+# 비밀 정보 — 절대 GitHub에 올리지 않는다
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# Claude 개인 설정 (각자 컴퓨터에만 둔다)
+.claude/settings.local.json
+.mcp.json
+.vscode/mcp.json
+
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 프로그래밍 언어별 임시 파일
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.ipynb_checkpoints/
+
+# 한글·워드 임시 파일
+~$*
+*.tmp
+
+# 업무 파일은 로컬에서 관리하고 안내서와 빈 폴더 표시만 포함한다.
+/input/**
+!/input/README.md
+!/input/01-강사양성/
+!/input/01-강사양성/.gitkeep
+!/input/02-수업자료/
+!/input/02-수업자료/.gitkeep
+!/input/03-강사파견/
+!/input/03-강사파견/.gitkeep
+/work/**
+!/work/README.md
+!/work/01-강사양성/
+!/work/01-강사양성/.gitkeep
+!/work/02-수업자료/
+!/work/02-수업자료/.gitkeep
+!/work/03-강사파견/
+!/work/03-강사파견/.gitkeep
+/output/**
+!/output/README.md
+!/output/01-강사양성/
+!/output/01-강사양성/.gitkeep
+!/output/02-수업자료/
+!/output/02-수업자료/.gitkeep
+!/output/03-강사파견/
+!/output/03-강사파견/.gitkeep
